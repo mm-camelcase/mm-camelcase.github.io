@@ -23,6 +23,7 @@ Since 2025 he has been a Platform & AI Engineer at Alludium. Before that he was 
 
 - [gpu-cost-optimisation](https://github.com/mm-camelcase/gpu-cost-optimisation): GPU workloads on AWS with Kubernetes and Spot Instances.
 - [weather-bridge-mcp](https://github.com/mm-camelcase/weather-bridge-mcp): a Spring Boot Model Context Protocol server that gives AI agents weather tools.
+- [aws-infra-demo](https://github.com/mm-camelcase/aws-infra-demo): modular Terragrunt infrastructure with Keycloak-secured Spring Boot and Vue apps on ECS.
 - [optimised-java](https://github.com/mm-camelcase/optimised-java): faster startup and smaller images with Gradle caching, Docker layering and GraalVM.
 - [task-api-demo](https://github.com/mm-camelcase/task-api-demo): a task management API in Spring Boot with REST and GraphQL.
 - [k8s-devenv](https://github.com/mm-camelcase/k8s-devenv): a one-command local Kubernetes development environment with minikube, Helm and Skaffold.
