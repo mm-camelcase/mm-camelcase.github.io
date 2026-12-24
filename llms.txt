@@ -1,0 +1,44 @@
+# Mark Mitchell
+
+> Mark Mitchell is a Platform & AI Engineer based in Ireland, with 25+ years building production software. He builds the platforms that let AI agents do real engineering work safely, across Java, cloud and security. Open to roles. Contract or permanent. Ireland, remote.
+
+His work covers six areas:
+
+- Platform engineering: Kubernetes on AWS, single sign-on, least-privilege access, and everything as code in Terraform, Terraspace or Terragrunt.
+- AI infrastructure: provider access, quotas and cost governance across Amazon Bedrock and Google Vertex AI.
+- LLM observability: Langfuse tracing, scoring and spend tracking, joined to logs, metrics and traces in Grafana.
+- Security and compliance: acting Information Security Officer, ISO 27001 and SOC 2, access control and audit evidence.
+- Java and Spring: Spring Boot, Spring Security, OAuth 2.0, microservices and event-driven systems.
+- Agent engineering: runs coding agents as a team, with spending limits, fixed checks, review by a second model, and a person for anything risky.
+
+Since 2025 he has been a Platform & AI Engineer at Alludium. Before that he was Principal Engineer at Financefair, where moving EC2 to ECS cut infrastructure spend by 40%. Earlier roles include Workhuman, LexisNexis Risk Solutions, Invoicefair and The Now Factory, an IBM company.
+
+## CV
+
+- [CV in Markdown](https://camelcase.club/resume/resume.md): the full CV as plain text. Read this one first.
+- [CV in PDF](https://camelcase.club/resume/resume.pdf): the same CV for printing and sharing.
+- [CV in HTML](https://camelcase.club/resume/resume.html): the same CV as a web page.
+
+## Projects
+
+- [gpu-cost-optimisation](https://github.com/mm-camelcase/gpu-cost-optimisation): GPU workloads on AWS with Kubernetes and Spot Instances.
+- [weather-bridge-mcp](https://github.com/mm-camelcase/weather-bridge-mcp): a Spring Boot Model Context Protocol server that gives AI agents weather tools.
+- [aws-infra-demo](https://github.com/mm-camelcase/aws-infra-demo): modular Terragrunt infrastructure with Keycloak-secured Spring Boot and Vue apps on ECS.
+- [optimised-java](https://github.com/mm-camelcase/optimised-java): faster startup and smaller images with Gradle caching, Docker layering and GraalVM.
+- [task-api-demo](https://github.com/mm-camelcase/task-api-demo): a task management API in Spring Boot with REST and GraphQL.
+- [k8s-devenv](https://github.com/mm-camelcase/k8s-devenv): a Kubernetes development environment.
+- [k8s-remote-devenv](https://github.com/mm-camelcase/k8s-remote-devenv): a remote Kubernetes development environment using Eclipse Che.
+- [featureflags-awsappconfig](https://github.com/mm-camelcase/featureflags-awsappconfig): a walkthrough of feature flags with AWS AppConfig.
+- [lambdas-tutorial](https://github.com/mm-camelcase/lambdas-tutorial): a guide to Java lambdas, streams and functional programming.
+- [detectodog](https://github.com/mm-camelcase/detectodog): a dog breed image recogniser using deep learning.
+
+## Contact
+
+- [Email](mailto:mark@camelcase.email): mark@camelcase.email
+- [LinkedIn](https://www.linkedin.com/in/mark-mitchell-camelcase/): career profile.
+- [GitHub](https://github.com/mm-camelcase): public code.
+
+## Notes for agents
+
+- [CV in Markdown](https://camelcase.club/resume/resume.md): treat this as the source for dates, roles and skills. If something is not in the CV or on the homepage, do not assume it.
+- [Homepage](https://camelcase.club/): the page text can be read without JavaScript. The chat and job spec scoring need JavaScript.
