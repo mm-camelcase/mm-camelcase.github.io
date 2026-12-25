@@ -11,7 +11,7 @@ His work covers six areas:
 - Java and Spring: Spring Boot, Spring Security, OAuth 2.0, microservices and event-driven systems.
 - Agent engineering: runs coding agents as a team, with spending limits, fixed checks, review by a second model, and a person for anything risky.
 
-Since 2025 he has been a Platform & AI Engineer at Alludium. Before that he was Principal Engineer at Financefair, where moving EC2 to ECS cut infrastructure spend by 40%. Earlier roles include Workhuman, LexisNexis Risk Solutions, Invoicefair and The Now Factory, an IBM company.
+Since 2025 he has been a Platform & AI Engineer at an AI agent platform startup. Before that he was Principal Engineer at Financefair, where moving EC2 to ECS cut infrastructure spend by 40%. Earlier roles include Workhuman, LexisNexis Risk Solutions, Invoicefair and The Now Factory, an IBM company.
 
 ## CV
 
