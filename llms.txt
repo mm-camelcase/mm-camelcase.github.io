@@ -1,6 +1,6 @@
 # Mark Mitchell
 
-> Mark Mitchell is a Platform & AI Engineer based in Ireland, with 25+ years building production software. He builds the platforms that let AI agents do real engineering work safely, across Java, cloud and security. Open to roles. Contract or permanent. Ireland, remote.
+> Mark Mitchell is a Platform & AI Engineer based in Ireland, with 25+ years building production software. He builds the platforms that let AI agents do real engineering work safely, across Java, cloud and security. He works remotely.
 
 His work covers six areas:
 
