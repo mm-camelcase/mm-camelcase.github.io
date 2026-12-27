@@ -1,15 +1,15 @@
 # Mark Mitchell
 
-> Mark Mitchell is a Platform & AI Engineer based in Ireland, with 25+ years building production software. He builds the platforms that let AI agents do real engineering work safely, across Java, cloud and security. He works remotely.
+> Mark Mitchell is a Platform & AI Engineer based in Ireland. For 25 years he wrote production software and infrastructure by hand, across Java, cloud and security. Now he directs coding agents that write it, and he builds the set-up that lets a team do the same safely. He works remotely.
 
 His work covers six areas:
 
+- Agent engineering: runs coding agents as a team, with spending limits, fixed checks, review by a second model, and a person for anything risky.
+- Java and Spring: Spring Boot, Spring Security, OAuth 2.0, microservices and event-driven systems.
 - Platform engineering: Kubernetes on AWS, single sign-on, least-privilege access, and everything as code in Terraform, Terraspace or Terragrunt.
 - AI infrastructure: provider access, quotas and cost governance across Amazon Bedrock and Google Vertex AI.
 - LLM observability: Langfuse tracing, scoring and spend tracking, joined to logs, metrics and traces in Grafana.
-- Security and compliance: acting Information Security Officer, ISO 27001 and SOC 2, access control and audit evidence.
-- Java and Spring: Spring Boot, Spring Security, OAuth 2.0, microservices and event-driven systems.
-- Agent engineering: runs coding agents as a team, with spending limits, fixed checks, review by a second model, and a person for anything risky.
+- Security and compliance: builds ISO 27001 and SOC 2 controls into the infrastructure, with single sign-on, least-privilege access and audit trails.
 
 Since 2025 he has been a Platform & AI Engineer at an AI agent platform startup. Before that he was Principal Engineer at Financefair, where moving EC2 to ECS cut infrastructure spend by 40%. Earlier roles include Workhuman, LexisNexis Risk Solutions, Invoicefair and The Now Factory, an IBM company.
 
