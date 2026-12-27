@@ -84,11 +84,11 @@
 <div data-custom-style="ContactRight">
 <p><strong>Email:</strong> <a
 href="mailto:mark@camelcase.email">mark@camelcase.email</a><br />
-<strong>Linkedin:</strong> <a
-href="https://www.linkedin.com/in/mark-mitchell-camelcase/">www.linkedin.com/mmc</a><br />
+<strong>LinkedIn:</strong> <a
+href="https://www.linkedin.com/in/mark-mitchell-camelcase/">linkedin.com/in/mark-mitchell-camelcase</a><br />
 <strong>Portfolio:</strong> <a
 href="https://www.camelcase.club/">www.camelcase.club</a><br />
-<strong>Github:</strong> <a
+<strong>GitHub:</strong> <a
 href="https://github.com/mm-camelcase">github.com/mm-camelcase</a></p>
 </div>
 <h2 id="summary">Summary</h2>
@@ -100,13 +100,30 @@ safely: isolated runs, spending limits, written rules, review by a
 second model, human approval and an audit trail. Also builds LLM systems
 that run in production (RAG, Amazon Bedrock, evals, Langfuse) and makes
 infrastructure meet ISO 27001 and SOC 2 by building the controls in.</p>
-<h2 id="technical-expertise">Technical Expertise</h2>
-<p><strong>AI &amp; Agentic Systems</strong></p>
+<h2 id="own-projects">Own Projects</h2>
 <ul>
-<li>RAG pipelines (Azure Document Intelligence, vector search, LLM
-tool-calling), AWS Bedrock, multi-cloud AI infrastructure (AWS/Azure),
-LLM observability (LangFuse), agent-assisted development at scale
-(parallel agent orchestration)</li>
+<li><strong>agentgate.</strong> A gateway that puts policy, human
+approval and an audit log between AI coding agents and AWS. <a
+href="https://github.com/mm-camelcase/agentgate">github.com/mm-camelcase/agentgate</a></li>
+<li><strong>Code factory.</strong> A pipeline that lets a coding agent
+fix one issue at a time, with written rules deciding what happens to
+each change. <a
+href="https://github.com/mm-camelcase/code-factory">github.com/mm-camelcase/code-factory</a></li>
+<li><strong>Agent standard.</strong> One standard for how coding agents
+work across my repos, with an audit that checks each repo. <a
+href="https://github.com/mm-camelcase/agent-standards">github.com/mm-camelcase/agent-standards</a></li>
+</ul>
+<p>Coding agents wrote most of the code, to my design and review.</p>
+<h2 id="technical-expertise">Technical Expertise</h2>
+<p><strong>Agent Engineering &amp; LLM Systems</strong></p>
+<ul>
+<li>Coding agents (Claude Code, Codex) with isolated runs, spending
+limits, review by a second vendor’s model, Rego policy gates (Open
+Policy Agent), human approval and audit logs. Model Context Protocol
+(MCP) servers. Shared AGENTS.md rules</li>
+<li>RAG pipelines (Azure Document Intelligence, vector search, tool
+calling), Amazon Bedrock, multi-cloud AI infrastructure (AWS and Azure),
+evals, Langfuse tracing and cost tracking</li>
 </ul>
 <p><strong>Cloud &amp; Platform Architecture</strong></p>
 <ul>
@@ -132,12 +149,12 @@ React, Angular and Vue.js</li>
 <h3 id="platform-ai-engineer-ai-agent-platform-startup">Platform &amp;
 AI Engineer — AI agent platform startup</h3>
 <p><strong>Jul 2025 – Present</strong></p>
-<p>Lead platform engineer, driving DevOps/SRE, AI infrastructure and
-security/compliance for a no-code agentic workflow platform, while also
-contributing as a developer on the platform’s core agentic tooling.
-Joined pre-infrastructure and built the majority of the platform
-foundation, using agent-accelerated development to cover ground well
-beyond typical single-engineer scope.</p>
+<p>Lead platform engineer and developer for an AI agent product. The
+role is wide: the core agent tooling, the platform, DevOps and SRE,
+observability, security and compliance, and the set-up that lets coding
+agents work safely. Joined before there was a platform and built most of
+its foundation. Coding agents write most of the code, to my design and
+review.</p>
 <p><strong>Key Achievements:</strong></p>
 <ul>
 <li>Designed and built the entire multi-cloud infrastructure-as-code
@@ -146,26 +163,25 @@ the architectural base the platform has scaled on since</li>
 <li>Built the first end-to-end automated release process:
 SemVer-versioned (major/minor/patch + hotfix), fully automated via
 GitHub Actions, Kubernetes and ArgoCD</li>
-<li>Led a full security lockdown of a previously ungoverned access model
-— replaced scattered static keys with AWS SSO and role-based permissions
-across pipelines and infrastructure, including AWS Bedrock access</li>
+<li>Set up single sign-on with role-based, least-privilege access across
+pipelines and infrastructure, including access to Amazon Bedrock</li>
 <li>Built a full observability stack from zero visibility to fully
 correlated traces, logs and metrics (Grafana), enabling direct
 trace-to-log-to-metric navigation during incident response; extended
-this with LangFuse for AI agent observability, correlated back to the
-same trace data (v4 SDK/OTEL upgrade planned)</li>
-<li>Built automated cost and error reporting used directly in CEO and
-executive-level meetings</li>
+this with Langfuse for AI agent observability, correlated back to the
+same trace data</li>
+<li>Built automated cost and error reporting that feeds weekly
+management reports</li>
 <li>Delivered a multi-cloud RAG pipeline end-to-end — infrastructure,
 code and architecture — ingesting and extracting documents via Azure
 Document Intelligence, indexing to a vector store, and retrieving
 results into LLM tool calls for downstream Q&amp;A; selected the
 ingestion engine via a structured, data-driven bake-off, documented and
 presented as a formal recommendation</li>
-<li>Designed and built infrastructure for a separate invite-only
-platform on an isolated AWS account for a sister company, including a
-self-serve developer setup that lets non-technical users configure and
-manage their own environment by pointing an agent at a page</li>
+<li>Designed and built the infrastructure for a second product on its
+own isolated AWS account, including a self-serve developer setup that
+lets non-technical users configure and manage their own environment by
+pointing an agent at a page</li>
 <li>Documented every major architectural decision as an ADR with a
 risk/reward analysis, ensuring decisions were deliberately scoped to the
 organisation’s size and stage rather than over-engineered</li>
